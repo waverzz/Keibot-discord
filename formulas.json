@@ -1,0 +1,32 @@
+{
+    "derivadas": {
+        "titulo": "Formulas de Derivadas",
+        "descripcion": "Reglas basicas de derivacion",
+        "url": "https://www.funciones.xyz/wp-content/uploads/2021/10/tabla-de-derivadas-compuestas-reglas-formulas-funciones-1536x1148.png"
+    },
+    "limites": {
+        "titulo": "Formulas de Limites",
+        "descripcion": "Propiedades de los límites y ejemplos indeterminación.",
+        "url": "https://i.pinimg.com/736x/04/24/e4/0424e436df45218b542c0b2aeb4a3da3.jpg"
+    },
+    "algebra": {
+        "título": "Formulas de Álgebra",
+        "descripcion": "Ecuaciones, productos notables y factorización.",
+        "url":"https://i.pinimg.com/1200x/95/84/df/9584dfe81d7cc9416c86e65712e852df.jpg"
+    },
+    "trigonometria": {
+        "titulo": "Formulas de Trignometría",
+        "descripcion": "Identidades trigonométricas y relaciones entre seno, coseno y tangente.",
+        "url": "https://www.colmayor.edu.co/wp-content/uploads/2019/03/identidades-trigonometricas.jpg"
+    },
+    "areas": {
+        "titulo": "Formulas de areas",
+        "descripcion": "Fórmulas para calcular áreas de figuras geométricas comunes.",
+        "url": "https://i.pinimg.com/1200x/f2/78/d0/f278d0d2db3a8ed7ac3d811f9544b811.jpg"
+    },
+    "factorizar": {
+        "titulo": "Metodos de factorizacion",
+        "descripcion": "Métodos de factorización más comunes",
+        "url": "https://i.pinimg.com/1200x/95/23/2c/95232cd76f6363eeaeeada677272c44e.jpg"
+    }
+}
